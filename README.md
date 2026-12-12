@@ -13,4 +13,4 @@
 
 ---
 
-<a href="mailto:hlinformatica.sp@gmail.com">![Gmail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)</a>
+<a href="mailto:hlinformatica.sp@gmail.com">![Email](https://img.shields.io/badge/Email-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)</a>
