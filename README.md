@@ -3,7 +3,7 @@
 
 - 👩🏽‍💻 I have been an IT Technician for over 20 years
 - 👩🏽‍💻 Front-end Developer
-- 📚 Currently learning C++
+- 📚 Currently learning C++ and Python
 - 💚 Brazilian
 - 😄 Pronouns: She/Her
 
